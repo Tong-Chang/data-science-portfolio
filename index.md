@@ -17,6 +17,8 @@ GitHub: [github.com/Tong-Chang](https://github.com/Tong-Chang)
 
 ## Project showcase
 
+[Assignment 01: King County house prices](#assignment-01) · [Assignment 02: Automobile sales](#assignment-02)
+
 ### Assessing the Economic Contribution of Tourism and Gaming Sectors in Macao
 
 **Research question.** Did the relationship between visitor arrivals and gross gaming revenue change after the pandemic? How much did gaming, food and beverage, and wholesale and retail contribute to Macao's economy?
@@ -61,7 +63,7 @@ almost nothing (r = 0.022) and zipcode as a plain number is negative (r = −0.0
 only the two Ridge models were tested on held-out data, using a single fixed split with no
 cross-validation. The data also covers one county over twelve months in 2014–2015.
 
-- **Repository:** [github.com/Tong-Chang/.data-science-project](https://github.com/Tong-Chang/.data-science-project)
+- **Repository:** [CISC7204 Assignment 01](https://github.com/Tong-Chang/cisc7204-assignment-01)
 - **Status:** Completed
 
 <a id="assignment-02"></a>
