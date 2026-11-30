@@ -36,6 +36,8 @@ GitHub: [github.com/Tong-Chang](https://github.com/Tong-Chang)
 - **Repository:** [CISC7204 team project archive](https://github.com/Tong-Chang/cisc7204-Class_A-Team_01-FinalProjectArchive)
 - **Status:** Completed team project
 
+<a id="assignment-01"></a>
+
 ### House Sales in King County, USA — what actually drives price?
 
 **Research question.** How accurately can a house's sale price in King County be predicted
@@ -61,3 +63,18 @@ cross-validation. The data also covers one county over twelve months in 2014–2
 
 - **Repository:** [github.com/Tong-Chang/.data-science-project](https://github.com/Tong-Chang/.data-science-project)
 - **Status:** Completed
+
+<a id="assignment-02"></a>
+
+### Automobile Sales During Recessions
+
+**Research question.** How did average automobile sales differ across recession and non-recession observations, and how did the difference vary by vehicle type?
+
+![Grouped bar chart comparing average automobile sales by vehicle type and recession status](images/automobile-sales-by-vehicle-type.png)
+
+**Findings.** In the course dataset, average sales fell from about 3,680 automobiles per observation outside recessions to about 1,382 during recessions. Every vehicle type showed lower recession averages.
+
+**Limitation.** These are descriptive comparisons from one course dataset. The comparisons do not isolate the causal effect of a recession.
+
+- **Repository:** [CISC7204 Assignment 02](https://github.com/Tong-Chang/cisc7204-assignment-02)
+- **Status:** Completed course case study
