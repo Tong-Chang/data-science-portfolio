@@ -17,7 +17,9 @@ GitHub: [github.com/Tong-Chang](https://github.com/Tong-Chang)
 
 ## Project showcase
 
-[Assignment 01: King County house prices](#assignment-01) · [Assignment 02: Automobile sales](#assignment-02)
+[Semester Project: Macao tourism & gaming](#semester-project) · [Assignment 01: King County house prices](#assignment-01) · [Assignment 02: Automobile sales](#assignment-02)
+
+<a id="semester-project"></a>
 
 ### Assessing the Economic Contribution of Tourism and Gaming Sectors in Macao
 
@@ -28,6 +30,8 @@ GitHub: [github.com/Tong-Chang](https://github.com/Tong-Chang)
 *The team used monthly official statistics to compare the pre-pandemic period, the disruption, and the recovery.*
 
 ![Separate scatter plots compare monthly changes in visitor arrivals and gross gaming revenue before and after the pandemic](images/macao-monthly-changes.png)
+
+*Month-to-month changes in visitor arrivals versus gross gaming revenue before and after the pandemic, showing similar short-term correlations across both periods.*
 
 **Findings.** The correlation between monthly arrivals and gaming revenue rose from 0.378 before the pandemic to 0.858 after reopening. The correlations for month-to-month changes were similar (0.677 and 0.656). The evidence did not establish a structural change in the relationship. Gaming value added accounted for 43.25% of Macao's 2024 GDP at producers' prices.
 
@@ -73,6 +77,8 @@ cross-validation. The data also covers one county over twelve months in 2014–2
 **Research question.** How did average automobile sales differ across recession and non-recession observations, and how did the difference vary by vehicle type?
 
 ![Grouped bar chart comparing average automobile sales by vehicle type and recession status](images/automobile-sales-by-vehicle-type.png)
+
+*Average automobile sales by vehicle type during recession and non-recession periods. Every vehicle category shows a lower average during recessions.*
 
 **Findings.** In the course dataset, average sales fell from about 3,680 automobiles per observation outside recessions to about 1,382 during recessions. Every vehicle type showed lower recession averages.
 
